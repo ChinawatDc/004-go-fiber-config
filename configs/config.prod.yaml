@@ -1,0 +1,7 @@
+app:
+  name: go-fiber-config
+  port: 8080
+  debug: false
+
+server:
+  prefork: true
